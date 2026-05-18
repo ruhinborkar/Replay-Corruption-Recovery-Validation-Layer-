@@ -1,0 +1,66 @@
+[
+    {
+        "corruption_type": "REORDERED_PACKETS",
+        "detection_status": "REPLAY FAILURE DETECTED",
+        "recovery_possible": true,
+        "failure_reason": [
+            "SEQUENCE_MUTATION_DETECTED",
+            "SEQUENCE_HASH_MISMATCH"
+        ],
+        "integrity_state": "COMPROMISED",
+        "validation_timestamp": "2026-05-17T14:48:20.691967+00:00"
+    },
+    {
+        "corruption_type": "DUPLICATE_PACKETS",
+        "detection_status": "REPLAY FAILURE DETECTED",
+        "recovery_possible": true,
+        "failure_reason": [
+            "SEQUENCE_MUTATION_DETECTED",
+            "SEQUENCE_HASH_MISMATCH"
+        ],
+        "integrity_state": "COMPROMISED",
+        "validation_timestamp": "2026-05-17T14:48:20.692094+00:00"
+    },
+    {
+        "corruption_type": "MISSING_PACKETS",
+        "detection_status": "REPLAY FAILURE DETECTED",
+        "recovery_possible": true,
+        "failure_reason": [
+            "SEQUENCE_MUTATION_DETECTED",
+            "SEQUENCE_HASH_MISMATCH"
+        ],
+        "integrity_state": "COMPROMISED",
+        "validation_timestamp": "2026-05-17T14:48:20.692195+00:00"
+    },
+    {
+        "corruption_type": "CORRUPTED_TRACE_ID",
+        "detection_status": "REPLAY FAILURE DETECTED",
+        "recovery_possible": true,
+        "failure_reason": [
+            "TRACE_CONTINUITY_BROKEN"
+        ],
+        "integrity_state": "COMPROMISED",
+        "validation_timestamp": "2026-05-17T14:48:20.692306+00:00"
+    },
+    {
+        "corruption_type": "BROKEN_SEQUENCE_ID",
+        "detection_status": "REPLAY FAILURE DETECTED",
+        "recovery_possible": true,
+        "failure_reason": [
+            "SEQUENCE_MUTATION_DETECTED",
+            "SEQUENCE_HASH_MISMATCH"
+        ],
+        "integrity_state": "COMPROMISED",
+        "validation_timestamp": "2026-05-17T14:48:20.692395+00:00"
+    },
+    {
+        "corruption_type": "PARTIAL_REPLAY_LOGS",
+        "detection_status": "REPLAY FAILURE DETECTED",
+        "recovery_possible": false,
+        "failure_reason": [
+            "MISSING_REQUIRED_FIELD::output"
+        ],
+        "integrity_state": "COMPROMISED",
+        "validation_timestamp": "2026-05-17T14:48:20.692453+00:00"
+    }
+]
